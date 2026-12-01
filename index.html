@@ -185,14 +185,14 @@ function loadAssets() {
   const names = ['player', 'ghoul', 'brute'];
   names.forEach(name => {
     const img = new Image();
-    img.src = `${name}.png?v=1`;
+    img.src = `${name}.png?v=2`;
     img.onload = () => {
       sprites[name] = makeTransparentSprite(img);
     };
   });
 
   const floorImg = new Image();
-  floorImg.src = 'floor.png?v=1';
+  floorImg.src = 'floor.png?v=2';
   floorImg.onload = () => {
     const fc = document.createElement('canvas');
     fc.width = 320;
